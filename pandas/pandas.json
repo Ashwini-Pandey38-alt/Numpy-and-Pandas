@@ -255,3 +255,6 @@ print(books)
 
 print("\nTotal value of all stock:")
 print(books["Stock Value"].sum())
+
+# Find books with fewer than 5 copies
+low_stock = books[books["Quantity"] < 5]
