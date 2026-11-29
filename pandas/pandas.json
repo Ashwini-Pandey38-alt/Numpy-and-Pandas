@@ -238,3 +238,20 @@ for position in range(len(order)):
 
 fastest_index = np.argmin(times)
 print("\nFastest runner:", runners[fastest_index])
+
+import pandas as pd
+
+books = pd.DataFrame({
+    "Book": ["Python Basics", "Math Guide", "English Stories", "Science Book"],
+    "Price": [300, 250, 180, 400],
+    "Quantity": [4, 10, 3, 6]
+})
+
+# Calculate the total value of each book's stock
+books["Stock Value"] = books["Price"] * books["Quantity"]
+
+print("Book shop inventory:")
+print(books)
+
+print("\nTotal value of all stock:")
+print(books["Stock Value"].sum())
