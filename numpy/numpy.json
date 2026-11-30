@@ -194,3 +194,7 @@ all_scores = np.concatenate((morning_scores, evening_scores))
 print("All scores:", all_scores)
 print("Average score:", np.mean(all_scores))
 print("Median score:", np.median(all_scores))
+# calculating the highest score
+high_scores = all_scores[all_scores >= 80]
+print("Scores of 80 or more:", high_scores)
+print("Number of high scores:", len(high_scores))
