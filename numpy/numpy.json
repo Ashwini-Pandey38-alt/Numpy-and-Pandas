@@ -180,3 +180,17 @@ print(people)
 
 print("\nNumber of emails by provider:")
 print(people["Provider"].value_counts())
+.
+.
+import numpy as np
+
+morning_scores = np.array([78, 85, 90, 67])
+evening_scores = np.array([88, 72, 95, 80])
+
+all_scores = np.concatenate((morning_scores, evening_scores))
+
+# showing all scores
+
+print("All scores:", all_scores)
+print("Average score:", np.mean(all_scores))
+print("Median score:", np.median(all_scores))
