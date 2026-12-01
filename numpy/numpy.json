@@ -198,3 +198,15 @@ print("Median score:", np.median(all_scores))
 high_scores = all_scores[all_scores >= 80]
 print("Scores of 80 or more:", high_scores)
 print("Number of high scores:", len(high_scores))
+
+import numpy as np
+
+steps = np.array([4000, 5200, 6100, 3500, 7000, 8000, 6500])
+#total runing 
+
+running_total = np.cumsum(steps)
+
+print("Steps each day:", steps)
+print("Running total:", running_total)
+print("Total steps:", np.sum(steps))
+print("Daily average:", np.mean(steps))
