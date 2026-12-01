@@ -203,10 +203,22 @@ import numpy as np
 
 steps = np.array([4000, 5200, 6100, 3500, 7000, 8000, 6500])
 #total runing 
-
 running_total = np.cumsum(steps)
 
 print("Steps each day:", steps)
 print("Running total:", running_total)
 print("Total steps:", np.sum(steps))
 print("Daily average:", np.mean(steps))
+import numpy as np
+
+steps = np.array([4000, 5200, 6100, 3500, 7000, 8000, 6500])
+# total running 
+running_total = np.cumsum(steps)
+
+print("Steps each day:", steps)
+print("Running total:", running_total)
+print("Total steps:", np.sum(steps))
+print("Daily average:", np.mean(steps))
+# goal days
+goal_days = np.sum(steps >= 6000)
+print("Days with 6000 or more steps:", goal_days)
