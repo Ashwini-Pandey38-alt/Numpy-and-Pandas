@@ -222,3 +222,11 @@ print("Daily average:", np.mean(steps))
 # goal days
 goal_days = np.sum(steps >= 6000)
 print("Days with 6000 or more steps:", goal_days)
+
+import numpy as np
+
+votes = np.array(["Blue", "Red", "Blue", "Green", "Red", "Blue"])
+
+colors, counts = np.unique(votes, return_counts=True)
+
+print("Vote results:")
