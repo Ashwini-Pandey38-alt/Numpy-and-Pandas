@@ -230,3 +230,8 @@ votes = np.array(["Blue", "Red", "Blue", "Green", "Red", "Blue"])
 colors, counts = np.unique(votes, return_counts=True)
 
 print("Vote results:")
+for i in range(len(colors)):
+    print(colors[i], ":", counts[i], "votes")
+
+winner_index = np.argmax(counts)
+print("\nMost voted color:", colors[winner_index])
